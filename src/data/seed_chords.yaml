@@ -1,0 +1,180 @@
+- name: Major Barre (E Shape)
+  root_string: 1
+  string_offsets:
+    6: 0
+    5: 2
+    4: 2
+    3: 1
+    2: 0
+    1: 0
+  intervals:
+    6: R
+    5: '5'
+    4: R
+    3: '3'
+    2: '5'
+    1: R
+- name: Minor Barre (E Shape)
+  root_string: 6
+  string_offsets:
+    6: 0
+    5: 2
+    4: 2
+    3: 0
+    2: 0
+    1: 0
+  intervals:
+    6: R
+    5: '5'
+    4: R
+    3: b3
+    2: '5'
+    1: R
+- name: Dominant 7th Barre (E Shape)
+  root_string: 6
+  string_offsets:
+    6: 0
+    5: 2
+    4: 0
+    3: 1
+    2: 0
+    1: 0
+  intervals:
+    6: R
+    5: '5'
+    4: b7
+    3: '3'
+    2: '5'
+    1: R
+- name: Major Barre (A Shape)
+  root_string: 5
+  string_offsets:
+    6: null
+    5: 0
+    4: 2
+    3: 2
+    2: 2
+    1: 0
+  intervals:
+    5: R
+    4: '5'
+    3: R
+    2: '3'
+    1: '5'
+- name: Minor Barre (A Shape)
+  root_string: 5
+  string_offsets:
+    6: null
+    5: 0
+    4: 2
+    3: 2
+    2: 1
+    1: 0
+  intervals:
+    5: R
+    4: '5'
+    3: R
+    2: b3
+    1: '5'
+- name: Dominant 7th Barre (A Shape)
+  root_string: 5
+  string_offsets:
+    6: null
+    5: 0
+    4: 2
+    3: 0
+    2: 2
+    1: 0
+  intervals:
+    5: R
+    4: '5'
+    3: b7
+    2: '3'
+    1: '5'
+- name: Minor 7th Barre (A Shape)
+  root_string: 5
+  string_offsets:
+    6: null
+    5: 0
+    4: 2
+    3: 0
+    2: 1
+    1: 0
+  intervals:
+    5: R
+    4: '5'
+    3: b7
+    2: b3
+    1: '5'
+- name: Maj Triag Am
+  root_string: 6
+  string_offsets:
+    6: null
+    5: null
+    4: null
+    3: 4
+    2: 3
+    1: 2
+  intervals: null
+- name: TEST1
+  root_string: 1
+  string_offsets:
+    6: 0
+    5: 0
+    4: 0
+    3: 0
+    2: 0
+    1: 0
+  intervals: null
+- name: Maj/1(3-1)
+  root_string: 3
+  string_offsets:
+    6: null
+    5: null
+    4: null
+    3: 2
+    2: 2
+    1: 0
+  intervals:
+    3: R
+    2: '3'
+    1: '5'
+- name: Min/1(3-1)
+  root_string: 3
+  string_offsets:
+    6: null
+    5: null
+    4: null
+    3: 2
+    2: 1
+    1: 0
+  intervals:
+    3: R
+    2: b3
+    1: '5'
+- name: Dim/1(3-1)
+  root_string: 3
+  string_offsets:
+    6: null
+    5: null
+    4: null
+    3: 3
+    2: 2
+    1: 0
+  intervals:
+    3: R
+    2: b3
+    1: b5
+- name: Aug/1(3-1)
+  root_string: 3
+  string_offsets:
+    6: null
+    5: null
+    4: null
+    3: 1
+    2: 1
+    1: 0
+  intervals:
+    3: R
+    2: '3'
+    1: '#5'
